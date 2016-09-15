@@ -54,8 +54,8 @@ located at the base installation folder, e.g. at `C:\Program Files\blueCFD-Core-
 
 
 # Updating the build of OpenFOAM 4.x in blueCFD-Core 2016
-The branch `blueCFD-Core-4.x` at (github.com/blueCFD/OpenFOAM-dev)(https://github.com/blueCFD/OpenFOAM-dev/tree/blueCFD-Core-4.x) 
-is updated once in a while to sync up with the oficial OpenFOAM-4.x repository at (github.com/OpenFOAM/OpenFOAM-4.x)[https://github.com/OpenFOAM/OpenFOAM-4.x].
+The branch `blueCFD-Core-4.x` at [github.com/blueCFD/OpenFOAM-dev](https://github.com/blueCFD/OpenFOAM-dev/tree/blueCFD-Core-4.x) 
+is updated once in a while to sync up with the oficial OpenFOAM-4.x repository at [github.com/OpenFOAM/OpenFOAM-4.x](https://github.com/OpenFOAM/OpenFOAM-4.x).
 The only problem is that building on Windows is still a bit *clunky* and the only
 guaranteed way to have it build correctly, is to follow these steps:
 
