@@ -86,7 +86,7 @@ guaranteed way to have it build correctly, is to follow these steps:
       wclean $line
       wmake $line
       wmakeVerifyExeDependencies $line || wmake $line
-  done > log.make2
+  done > log.make2 2>&1
   ```
 
   4. Check the two log files `log.make` and `log.make2` for errors, although
