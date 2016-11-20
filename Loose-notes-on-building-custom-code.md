@@ -52,7 +52,7 @@ To make one's own custom solvers and libraries build in Windows, the following m
       ```
       wmakeVerifyExeDependencies ./
       ```
-      **Warning**: If you are using blueCFD-Core 2016-1, please read the next section [Bug fix for `wmakeVerifyExeDependencies` in blueCFD-Core 2016-1](#bug-fix-for-wmakeVerifyExeDependencies-in-bluecfd-core-2016-1).
+      **Warning**: If you are using blueCFD-Core 2016-1, please read the next section [Bug fix for `wmakeVerifyExeDependencies` in blueCFD-Core 2016-1](#bug-fix-for-wmakeverifyexedependencies-in-bluecfd-core-2016-1).
 
    b. Then build the application once again by running:
       ```
@@ -61,4 +61,14 @@ To make one's own custom solvers and libraries build in Windows, the following m
 
 
 # Bug fix for `wmakeVerifyExeDependencies` in blueCFD-Core 2016-1
-TODO
+As reported in [issue #32](https://github.com/blueCFD/Core/issues/32), there is a bug in the script `wmakeVerifyExeDependencies`, as provided in blueCFD-Core 2016-1.
+
+To apply this fix, you have at least two options, where the simplest one is to run the following commands:
+```
+foam
+cd wmake
+wget https://raw.githubusercontent.com/blueCFD/OpenFOAM-dev/blueCFD-Core-4.x/wmake/wmakeVerifyExeDependencies -O wmakeVerifyExeDependencies
+```
+This will get you the updated script and should fix the problem.
+
+The other option is to get the latest developments and update the build as instructed here: [Quick notes on how to update build](Quick-notes-on-how-to-update-build) - although this is a considerably time-consuming effort to rebuild from source code, but at least it will get you the latest bug fixes..
