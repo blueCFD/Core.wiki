@@ -19,7 +19,7 @@ When using the installer for the first time, it will use the following options b
 
  3. It will create the start menu for blueCFD-Core 2016, although the contents of the menu will be different depending on the Windows version:
    * On Windows 7, it will provide a fully populated menu in Start Menu.
-   * On Windows 8 and newer, it will only provide 3 links, where the remaining links are placed in a folder within the blueCFD-Core installation folder.
+   * On Windows 8 and newer, it will only provide 6 links, where the remaining links are placed in the folder `Start Menu` within the blueCFD-Core installation folder.
 
  4. It has additional 5 check-box options, which are as follows:
 
@@ -31,7 +31,7 @@ When using the installer for the first time, it will use the following options b
 
      4. `Install MS-MPI 7.1 into Windows for global use (recommended)` - this selected by default; even when not selected, the installer will be made available inside the `AddOns` folder within the blueCFD-Core installation folder.
 
-     5. `Enable write permissions in user-related folders within the installation` - this is selected by default. For more details about which folders have their permissions changed see section [Folders that need user-side permissions](#TODO).
+     5. `Enable write permissions in user-related folders within the installation` - this is selected by default. For more details about which folders have their permissions changed see section [Folders that need user-side permissions](#folders-that-need-user-side-permissions).
 
  5. At the end of the installation, it has 3 additional check boxes, all turned on by default:
 
@@ -93,6 +93,7 @@ The following list provides a one-to-one control of each one of the [Default opt
      4. `installMSMPI71` - `Install MS-MPI 7.1 into Windows for global use (recommended)`
 
      5. `modifypermissions` - `Enable write permissions in user-related folders within the installation`
+         * Reminder: For more details see section [Folders that need user-side permissions](#folders-that-need-user-side-permissions).
 
     To select these options, use the command line argument `/TASKS=""`, for example:
     ```
@@ -117,3 +118,20 @@ This will make the installer not use administrative powers and will install by d
 
 
 # Folders that need user-side permissions
+In order to simplify the default installation process, the blueCFD-Core installers provide the option to `Enable write permissions in user-related folders within the installation`, which means that the list of folders below will be changed from read-only to read-write permissions for normal users, so that the resulting blueCFD-Core installation can be used as intended. 
+
+The list of folders which have their permissions changed are as follows:
+```
+msys64\home\ofuser
+msys64\etc
+msys64\dev
+msys64\tmp
+msys64\var\tmp
+ofuser-of4
+```
+
+If either one of the options `of4x/git` (install the git trees) or `of4x/dev` (install the development files) are selected, then the following folders will also have their permissions changed for easier software development:
+```
+OpenFOAM-4.x
+ThirdParty-4.x
+```
