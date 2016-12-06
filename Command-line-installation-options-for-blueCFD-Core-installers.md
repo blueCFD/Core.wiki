@@ -1,3 +1,13 @@
+# Table of contents
+* [Introduction](#introduction)
+* [Default options](#default-options)
+* [Controlling the installation options from the command line](#controlling-the-installation-options-from-the-command-line)
+  * [Important Notes](#important-notes)
+* [Option for Administrators that want to install for personal use](#option-for-administrators-that-want-to-install-for-personal-use)
+* [Folders that need user-side permissions](#folders-that-need-user-side-permissions)
+* [Installation options for installing MS-MPI](#installation-options-for-installing-ms-mpi)
+
+
 # Introduction
 
 This wiki page is aimed towards administrators and advanced users who wish to have automated installation control over the blueCFD-Core installers. The instructions are hard-coded to the 2016 series, but the majority of the functions should remain the same in 2017, possibly with a few additions.
