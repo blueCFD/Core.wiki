@@ -100,11 +100,19 @@ The following list provides a one-to-one control of each one of the [Default opt
     blueCFD-Core-2016-1-win64-setup.exe /TASKS="notepad2_reg,modifypermissions"
     ```
 
- 5. In order to not select any of the check-box options at the end of the installation, either one of the possible command line arguments `/SILENT` or `/VERYSILENT` has to be used, for example:
+ 5. Unfortunately there is not command line control for the check-box options at the end of the installation. These can only be unselected interactively and will be used by default.
+
+
+## Important Notes
+
+  * In section [Installation options for installing MS-MPI](#installation-options-for-installing-ms-mpi) are provided more details on how to launch the MS-MPI installer through the command line, given that the blueCFD-Core installer will launch the MS-MPI installer interactively by default.
+
+  * Keep in mind that running this from the command line might still ask for the permission to install, if launched from an account that has administrative capabilities, but does not have full administrative power by default. For more details on how to do that, see [Microsoft Windows -> Command-Line Reference -> Runas](https://technet.microsoft.com/en-us/library/cc771525(v=ws.11).aspx).
+
+  * As explained in the page [Inno Setup Command Line Parameters](http://www.jrsoftware.org/ishelp/topic_setupcmdline.htm), the options `/SILENT` (progress bar still appears) or `/VERYSILENT` (no windows) can be used to reduce interaction with the user, for example:
     ```
     blueCFD-Core-2016-1-win64-setup.exe /SILENT
     ```
-
 
 
 # Option for Administrators that want to install for personal use
@@ -135,3 +143,22 @@ If either one of the options `of4x/git` (install the git trees) or `of4x/dev` (i
 OpenFOAM-4.x
 ThirdParty-4.x
 ```
+
+
+# Installation options for installing MS-MPI
+
+As explained in the section [Controlling the installation options from the command line](#controlling-the-installation-options-from-the-command-line), the MS-MPI installer is launched interactively by default by the blueCFD-Core installer. And even when the respective task to install MS-MPI is not used, its installer is placed at `AddOns\MSMPI71_MSMpiSetup.exe`, which means that this can be launched automatically afterwards.
+
+The command line options available are as follows (quoting from the dialogue box shown when running `MSMPI71_MSMpiSetup.exe /?`):
+
+> Usage: `MSMPISetup.exe [flags ...]`
+> Flags:
+>  * \[-unattend\] - This will run with no UI.
+>  * \[-force\] - Specifies to overwrite any existing version.
+>  * \[-minimal\] - This will install just the runtime components.
+>  * \[-full\] - This will install all components.
+>  * \[-installroot <folder_path>\] - Specifies the install directory.
+>  * \[-temp <folder_path>\] - Specifies the temp directory to extract files.
+>  * \[-log <file_path>\] - Specifies the path to write the MSI log file.
+>  * \[-appendlog\] - Will append to log file instead of overwrite it.
+>  * \[-verbose\] - Specifies to use verbose logging with the MSI.
