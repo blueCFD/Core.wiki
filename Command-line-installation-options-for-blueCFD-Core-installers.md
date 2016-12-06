@@ -31,7 +31,7 @@ When using the installer for the first time, it will use the following options b
 
      4. `Install MS-MPI 7.1 into Windows for global use (recommended)` - this selected by default; even when not selected, the installer will be made available inside the `AddOns` folder within the blueCFD-Core installation folder.
 
-     5. `Enable write permissions in user-related folders within the installation` - this is selected by default.
+     5. `Enable write permissions in user-related folders within the installation` - this is selected by default. For more details about which folders have their permissions changed see section [Folders that need user-side permissions](#TODO).
 
  5. At the end of the installation, it has 3 additional check boxes, all turned on by default:
 
@@ -73,29 +73,36 @@ The following list provides a one-to-one control of each one of the [Default opt
     blueCFD-Core-2016-1-win64-setup.exe /TYPE=custom /COMPONENTS="Base_Files, of4x, mpi/msmpi71"
     ```
 
- 3. *TODO* It will create the start menu for blueCFD-Core 2016, although the contents of the menu will be different depending on the Windows version:
-   * On Windows 7, it will provide a fully populated menu in Start Menu.
-   * On Windows 8 and newer, it will only provide 3 links, where the remaining links are placed in a folder within the blueCFD-Core installation folder.
+ 3. The start menu group name can be controlled with the command line argument `/GROUP=""`, for example:
+    ```
+    blueCFD-Core-2016-1-win64-setup.exe /GROUP="CFD\blueCFD-Core-2016-1"
+    ```
+    On the other hand, to disable the creation of this icon group, use the argument `/NOICONS`, for example:
+    ```
+    blueCFD-Core-2016-1-win64-setup.exe /NOICONS
+    ```
 
- 4. *TODO* It has additional 5 check-box options, which are as follows:
+ 4. In order to control each of the additional 5 check-box options, the following corresponding keywords are used:
 
-     1. `Create icons on the desktop` - this is selected by default on Windows 8 and newer, which it's unselected on Windows 7.
+     1. `desktopicon` - `Create icons on the desktop`
 
-     2. `Add MSys2 terminal to the right-click on any folder in Windows Explorer.` - this selected by default.
+     2. `msys_reg` - `Add MSys2 terminal to the right-click on any folder in Windows Explorer.`
 
-     3. `Add Notepad2 to the right-click on any file in Windows Explorer.` - this selected by default.
+     3. `notepad2_reg` - `Add Notepad2 to the right-click on any file in Windows Explorer.`
 
-     4. `Install MS-MPI 7.1 into Windows for global use (recommended)` - this selected by default; even when not selected, the installer will be made available inside the `AddOns` folder within the blueCFD-Core installation folder.
+     4. `installMSMPI71` - `Install MS-MPI 7.1 into Windows for global use (recommended)`
 
-     5. `Enable write permissions in user-related folders within the installation` - this is selected by default.
+     5. `modifypermissions` - `Enable write permissions in user-related folders within the installation`
 
- 5. *TODO* At the end of the installation, it has 3 additional check boxes, all turned on by default:
+    To select these options, use the command line argument `/TASKS=""`, for example:
+    ```
+    blueCFD-Core-2016-1-win64-setup.exe /TASKS="notepad2_reg,modifypermissions"
+    ```
 
-     1. `blueCFD-Core Online User Guides` - Open the web-page to the online User Guides page.
-
-     2. `Follow us on Twitter @bluecapept` - Open the web-page for our Twitter feed 
-
-     3. `Follow us on LinkedIn` - Open the web-page for our LinkedIn page 
+ 5. In order to not select any of the check-box options at the end of the installation, either one of the possible command line arguments `/SILENT` or `/VERYSILENT` has to be used, for example:
+    ```
+    blueCFD-Core-2016-1-win64-setup.exe /SILENT
+    ```
 
 
 
@@ -107,3 +114,6 @@ blueCFD-Core-2016-1-win64-setup.exe /SINGLEUSER=1
 ```
 
 This will make the installer not use administrative powers and will install by default on the user's own personal folders, as described in section [Default options](#default-options).
+
+
+# Folders that need user-side permissions
