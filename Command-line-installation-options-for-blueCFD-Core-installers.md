@@ -10,6 +10,7 @@ Therefore, this wiki page aims to document the details relevant to blueCFD-Core'
 # Default options
 
 When using the installer for the first time, it will use the following options by default:
+
  1. Depending on the permission level of the user running the installer, it will use the respective default installation folder:
    * Users that have administrative powers (not necessarily the _Administrator_ account), it will install at the standard 64-bit location, for example: `C:\Program Files\blueCFD-Core-2016`
    * Normal users can still use the installer, which will install in their own applications path, for example, in `C:\Users\username\AppData\Roaming\blueCFD-Core-2016`, where _username_ is the personal account name.
@@ -43,7 +44,60 @@ When using the installer for the first time, it will use the following options b
 
 # Controlling the installation options from the command line
 
-TODO
+The following list provides a one-to-one control of each one of the [Default options](#default-options):
+
+ 1. There are two possible ways to control the installation location:
+
+     1. The direct control for personal installation is detailed in section [Option for Administrators that want to install for personal use](option-for-administrators-that-want-to-install-for-personal-use).
+
+     2. For full control of the path, the argument `/DIR=PATH` can be used, for example:
+     ```
+     blueCFD-Core-2016-1-win64-setup.exe /DIR="D:\blueCFD-2016"
+     ```
+
+ 2. There are two types of installation available: "Full Installation" and "Custom Installation". Nonetheless, the way these are controlled is through the actual components that are used by the installer, through their keyword names:
+
+     * `Base_Files` - Install the core of blueCFD-Core, which includes MSys2.
+     * `paraview` - Install ParaView in the `AddOns` folder, for which you should either already have an MS-MPI version installed or also select the option `mpi/msmpi71`.
+     * `paraview/associate` - Associate the `.foam` file extension to be opened with ParaView.
+     * `mpi` - Install the general MPI runtime and installs the respective OpenFOAM libraries.
+     * `mpi/msmpi71` - Install the files needed for using MS-MPI 7.1, including the placement of the MS-MPI 7.1 installer in the `AddOns` folder.
+     * `of4x` - Install the binaries, scripts and tutorials for OpenFOAM 4.x.
+     * `of4x/git` - Install the git trees, for easily keeping track of source code bug fixes in the provided port of OpenFOAM 4.x.
+     * `of4x/dev` - Install the development files and auxiliary building files (required for OpenFOAM's `#codeStream` feature).
+     * `gnuplot` - Install Gnuplot in the `AddOns` folder.
+     * `notepad2` - Install Notepad2 in the `AddOns` folder.
+
+    In order to use these options the command line arguments `/TYPE=custom` and `/COMPONENTS=""` have to be used. For example:
+    ```
+    blueCFD-Core-2016-1-win64-setup.exe /TYPE=custom /COMPONENTS="Base_Files, of4x, mpi/msmpi71"
+    ```
+
+ 3. *TODO* It will create the start menu for blueCFD-Core 2016, although the contents of the menu will be different depending on the Windows version:
+   * On Windows 7, it will provide a fully populated menu in Start Menu.
+   * On Windows 8 and newer, it will only provide 3 links, where the remaining links are placed in a folder within the blueCFD-Core installation folder.
+
+ 4. *TODO* It has additional 5 check-box options, which are as follows:
+
+     1. `Create icons on the desktop` - this is selected by default on Windows 8 and newer, which it's unselected on Windows 7.
+
+     2. `Add MSys2 terminal to the right-click on any folder in Windows Explorer.` - this selected by default.
+
+     3. `Add Notepad2 to the right-click on any file in Windows Explorer.` - this selected by default.
+
+     4. `Install MS-MPI 7.1 into Windows for global use (recommended)` - this selected by default; even when not selected, the installer will be made available inside the `AddOns` folder within the blueCFD-Core installation folder.
+
+     5. `Enable write permissions in user-related folders within the installation` - this is selected by default.
+
+ 5. *TODO* At the end of the installation, it has 3 additional check boxes, all turned on by default:
+
+     1. `blueCFD-Core Online User Guides` - Open the web-page to the online User Guides page.
+
+     2. `Follow us on Twitter @bluecapept` - Open the web-page for our Twitter feed 
+
+     3. `Follow us on LinkedIn` - Open the web-page for our LinkedIn page 
+
+
 
 # Option for Administrators that want to install for personal use
 
