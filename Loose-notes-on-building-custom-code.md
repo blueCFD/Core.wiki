@@ -1,3 +1,9 @@
+* [Preface](#preface)
+* [Introduction](#introduction)
+* [Adapting code](#adapting-code)
+* [Bug fix for `wmakeVerifyExeDependencies` in blueCFD-Core 2016-1](#bug-fix-for-wmakeverifyexedependencies-in-bluecfd-core-2016-1)
+
+
 # Preface
 This wiki page aims to provide at least a few loose notes on how to build custom code with blueCFD-Core's MSys2 shell environment. Furthermore, a fair *chunk* of information provided here has been copied from the blueCFD-Core 2.3-1 User Guide.
 

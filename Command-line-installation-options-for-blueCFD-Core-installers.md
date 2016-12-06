@@ -1,4 +1,3 @@
-# Table of contents
 * [Introduction](#introduction)
 * [Default options](#default-options)
 * [Controlling the installation options from the command line](#controlling-the-installation-options-from-the-command-line)

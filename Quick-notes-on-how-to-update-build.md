@@ -2,6 +2,7 @@
 * [Setting up the work environment](#setting-up-the-work-environment)
 * [Updating the build of OpenFOAM 4.x in blueCFD-Core 2016](#updating-the-build-of-openfoam-4x-in-bluecfd-core-2016)
 
+
 # Introduction
 To consolidate information share in issues [#19](https://github.com/blueCFD/Core/issues/19)
 and [#20](https://github.com/blueCFD/Core/issues/20), this wiki page aims to

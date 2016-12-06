@@ -1,3 +1,8 @@
+* [Introduction](#introduction)
+* [How to create a patch file](#how-to-create-a-patch-file)
+  * [Example case: Creating detailed patch files for OpenFOAM 4.x *vs* blueCFD-Core 2016-1](#example-case:-creating-detailed-patch-files-for-openfoam-4x-vs-bluecfd-core-2016-1)
+
+
 # Introduction
 This page is currently just outlining the steps used to create the patch files that are provided with each release, for developers to have an easier time to see what's different between OpenFOAM and the ports provided by the blueCFD-Core project.
 
