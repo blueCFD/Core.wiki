@@ -137,7 +137,7 @@ This will make the installer not use administrative powers and will install by d
 
 
 # Folders that need user-side permissions
-In order to simplify the default installation process, the blueCFD-Core installers provide the option to `Enable write permissions in user-related folders within the installation`, which means that the list of folders below will be changed from read-only to read-write permissions for normal users, so that the resulting blueCFD-Core installation can be used as intended. 
+In order to simplify the default installation process, the blueCFD-Core installers provide the option to `Enable write permissions in user-related folders within the installation`, which means that the list of folders below will be changed from read-only to read-write permissions for normal users, so that the resulting blueCFD-Core installation can be used as intended. **Note:** If this option is turned off, see the FAQ entry [Read-only installation of blueCFD-Core](http://bluecfd.github.io/Core/FAQ/bluecfd-core-read-only-installation/).
 
 The list of folders which have their permissions changed are as follows:
 ```
