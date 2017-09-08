@@ -42,6 +42,8 @@ When using the installer for the first time, it will use the following options b
 
      5. `Enable write permissions in user-related folders within the installation` - this is selected by default. For more details about which folders have their permissions changed see section [Folders that need user-side permissions](#folders-that-need-user-side-permissions).
 
+         * **Note**: Starting with blueCFD-Core 2016-2, when this option is not selected, the installation will automatically adapt itself to a read-only installation and it will rely on mounting all user-side folders on the user's own profile folder. For more details, see the FAQ entry [Read-only installation of blueCFD-Core](http://bluecfd.github.io/Core/FAQ/bluecfd-core-read-only-installation/).
+
  5. At the end of the installation, it has 3 additional check boxes, all turned on by default:
 
      1. `blueCFD-Core Online User Guides` - Open the web-page to the online User Guides page.
