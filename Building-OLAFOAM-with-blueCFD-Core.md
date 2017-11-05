@@ -9,9 +9,11 @@ Topics:
 
 # Setting up matplotlib and PyLab in blueCFD-Core
 
-To install `matplotlib` (and PyLab that comes with it), it's as simple as running the following command in the blueCFD-Core terminal:
+To install `matplotlib` (and PyLab that comes with it), it's as simple as running the following commands in the blueCFD-Core terminal:
 
 ```
+pacman -S mingw64/mingw-w64-x86_64-python2-pip
+python -m pip install functools32
 pacman -S mingw64/mingw-w64-x86_64-python2-matplotlib
 ```
 
