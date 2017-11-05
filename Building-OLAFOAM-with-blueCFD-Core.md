@@ -51,9 +51,9 @@ Follow these steps to download and build OLAFOAM:
    ./allMake
    ```
 
-6. If all goes well, it should end with the message:
+6. If all goes well, it should end with a message such as this (OpenFOAM version may be different):
    ```
-   olaDyMFoam compiled successfully for OpenFOAM 5.x
+   OLAFOAM has been installed successfully for OpenFOAM 4.x
    ```
 
    * If it does not end with this message, then please run:
