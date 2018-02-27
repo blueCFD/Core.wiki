@@ -33,4 +33,15 @@ In this page are listed the patch files that are available for each one of the b
 
   * [ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-1.patch.gz](https://github.com/blueCFD/Core/releases/download/blueCFD-Core-2017-1/ThirdParty-5.x.blueCFD-Core-5.x__blueCFD-Core-2017-1.patch.gz)
       * SHA1: `742f6e14402f9d0f192f5977903667bd9644684b`
-      * This patch file provides the changes made to the `ThirdParty-5.x` folder (commit ` 382629e0285fb2a3fa277dadcbfb5023f619c030`) and that was released in blueCFD-Core 5.x (tag `blueCFD-Core-2017-1`)
+      * This patch file provides the changes made to the `ThirdParty-5.x` folder (commit `382629e0285fb2a3fa277dadcbfb5023f619c030`) and that was released in blueCFD-Core 5.x (tag `blueCFD-Core-2017-1`)
+
+# blueCFD-Core 2017-2
+
+  * [OpenFOAM-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz](https://github.com/blueCFD/Core/releases/download/blueCFD-Core-2017-2/OpenFOAM-5.x.blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz)
+      * SHA1: `c3b51cf7ed651a115e8f11590f67f9f2bfb8e7aa`
+      * This patch file provides the changes made to the `OpenFOAM-5.x` folder (commit `19576d14a099e0b21e88a22b57fcf027d00ffa50`) and that was released in blueCFD-Core 5.x (tag `blueCFD-Core-2017-1`)
+
+  * [ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz](https://github.com/blueCFD/Core/releases/download/blueCFD-Core-2017-2/ThirdParty-5.x.blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz)
+      * SHA1: `527d70991425d64e92e9694914c3b08d96f282f0`
+      * This patch file provides the changes made to the `ThirdParty-5.x` folder (commit `a807587a7babd4d03b62794b26e5ef4105301416`) and that was released in blueCFD-Core 5.x (tag `blueCFD-Core-2017-1`)
+

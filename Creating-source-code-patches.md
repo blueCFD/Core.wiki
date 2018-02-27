@@ -43,3 +43,24 @@ gzip < OpenFOAM-4.x...blueCFD-Core-4.x__blueCFD-Core-2016-1.patch > OpenFOAM-4.x
 gzip < ThirdParty-4.x...blueCFD-Core-4.x__blueCFD-Core-2016-1.patch > ThirdParty-4.x...blueCFD-Core-4.x__blueCFD-Core-2016-1.patch.gz
 ```
 
+
+## Example case: Creating detailed patch files for OpenFOAM 5.x *vs* blueCFD-Core 2017-2
+
+Commands used for getting patches:
+
+```
+cd OpenFOAM-5.x
+git checkout blueCFD-Core-5.x
+git diff -M20% --patience -C20% --find-copies-harder -l1000000 OpenFOAM-5.x > ../patches/OpenFOAM-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch
+
+cd ../ThirdParty-5.x
+git checkout blueCFD-Core-5.x
+git diff --patience --diff-filter=ACMRTUXB OpenFOAM-5.x > ../patches/ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch
+
+cd ../patches/
+gzip < OpenFOAM-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch > OpenFOAM-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz
+gzip < ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch > ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz
+
+sha1sum OpenFOAM-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz
+sha1sum ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz
+```
