@@ -79,61 +79,80 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
    Flex is version 2.6.0 (Minor version: 0)
    OpenFOAM-version: Major 4 Minor 0 Patch 0 (-1 == x / 0) Fork: openfoam
    No change to swak4FoamParsers/foamVersion4swak.H
-   wmake libso swak4FoamParsers
-   wmake libso swakLagrangianParser
-   wmake libso groovyBC
-   wmake libso swakFunctionObjects
-   wmake libso simpleFunctionObjects
-   wmake libso simpleLagrangianFunctionObjects
-   wmake libso simpleSearchableSurfaces
-   wmake libso simpleSwakFunctionObjects
-   wmake libso swakTopoSources
-   wmake libso swakDynamicMesh
-   wmake libso swakSourceFields
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswak4FoamParsers.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakLagrangianParser.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libgroovyBC.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakFunctionObjects.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libsimpleFunctionObjects.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libsimpleLagrangianFunctionObjects.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libsimpleSearchableSurfaces.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libsimpleSwakFunctionObjects.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakTopoSources.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakDynamicMesh.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakSourceFields.dll' is up to date.
    Compiling swakFvOptions
-   wmake libso swakFvOptions
-   wmake libso swakStateMachine
-   wmake libso groovyStandardBCs
-   wmake libso swakPythonIntegration
-   wmake libso swakChemistryModelFunctionPlugin
-   wmake libso swakDynamicMeshFunctionPlugin
-   wmake libso swakFvcSchemesFunctionPlugin
-   wmake libso swakLagrangianCloudSourcesFunctionPlugin
-   wmake libso swakLocalCalculationsFunctionPlugin
-   wmake libso swakMeshQualityFunctionPlugin
-   wmake libso swakMeshWaveFunctionPlugin
-   wmake libso swakMRFFunctionPlugin
-   wmake libso swakQuantileFunctionPlugin
-   wmake libso swakRadiationModelFunctionPlugin
-   wmake libso swakRandomFunctionPlugin
-   wmake libso swakShiftFieldFunctionPlugin
-   wmake libso swakSurfacesAndSetsFunctionPlugin
-   wmake libso swakThermoTurbFunctionPlugin
-   wmake libso swakTransportTurbFunctionPlugin
-   wmake libso swakVelocityFunctionPlugin
-   wmake libso coalCloudAdaptor
-
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakFvOptions.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakStateMachine.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libgroovyStandardBCs.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakPythonIntegration.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakChemistryModelFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakDynamicMeshFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakFvcSchemesFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakLagrangianCloudSourcesFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakLocalCalculationsFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakMeshQualityFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakMeshWaveFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakMRFFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakQuantileFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakRadiationModelFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakRandomFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakShiftFieldFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakSurfacesAndSetsFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakThermoTurbFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakTransportTurbFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakVelocityFunctionPlugin.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakCoalCloudAdaptor.dll' is up to date.
+   
    If you have your own function-plugins you can specify them using the SWAK_USER_PLUGINS environment variable and they would be compiled now. If you don't know what this means: don't bother. You propably don't need it
-
-   wmake libso simpleCloudFunctionObjects
-   wmake libso swakCloudFunctionObjects
-   wmake calcNonUniformOffsetsForMapped
-   wmake fieldReport
-   wmake funkyDoCalc
-   wmake funkyPythonPostproc
-   wmake funkySetAreaFields
-   wmake funkySetBoundaryField
-   wmake funkySetFields
-   wmake funkySetLagrangianField
-   wmake funkyWarpMesh
-   wmake replayTransientBC
-   wmake writeBoundarySubfields
-
-
-   If you want to use swakCoded-function object or compile software based on swak set the environment variable SWAK4FOAM_SRC to /home/ofuser/blueCFD/ofuser-of5/swak4Foam/Libraries (most people will be fine without setting that variable)
+   
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libsimpleCloudFunctionObjects.dll' is up to date.
+   '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/lib/libswakCloudFunctionObjects.dll' is up to date.
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/calcNonUniformOffsetsForMapped'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/calcNonUniformOffsetsForMapped.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/calcNonUniformOffsetsForMapped'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/fieldReport'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/fieldReport.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/fieldReport'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkyDoCalc'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/funkyDoCalc.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkyDoCalc'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkyPythonPostproc'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/funkyPythonPostproc.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkyPythonPostproc'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkySetBoundaryField'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/funkySetBoundaryField.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkySetBoundaryField'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkySetFields'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/funkySetFields.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkySetFields'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkySetLagrangianField'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/funkySetLagrangianField.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkySetLagrangianField'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkyWarpMesh'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/funkyWarpMesh.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/funkyWarpMesh'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/replayTransientBC'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/replayTransientBC.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/replayTransientBC'
+   make[1]: Entering directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/writeBoundarySubfields'
+   make[1]: '/home/ofuser/blueCFD/ofuser-of4/platforms/mingw_w64GccDPInt32Opt/bin/writeBoundarySubfields.exe' is up to date.
+   make[1]: Leaving directory '/home/ofuser/blueCFD/ofuser-of4/swak4Foam/Utilities/writeBoundarySubfields'
+   
+   
+   If you want to use swakCoded-function object or compile software based on swak set the environment variable SWAK4FOAM_SRC to /home/ofuser/blueCFD/ofuser-of4/swak4Foam/Libraries (most people will be fine without setting that variable)
    ```
 
-   1. If your run does not end with an output similar to the above, then please run:
+   1. If your run does not show an output similar to the above, then please run:
 
      ```
      gzip < log.make > log.make.gz
@@ -259,7 +278,7 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2017:
    If you want to use swakCoded-function object or compile software based on swak set the environment variable SWAK4FOAM_SRC to /home/ofuser/blueCFD/ofuser-of5/swak4Foam/Libraries (most people will be fine without setting that variable)
    ```
 
-   1. If your run does not end with an output similar to the above, then please run:
+   1. If your run does not show an output similar to the above, then please run:
 
      ```
      gzip < log.make > log.make.gz
