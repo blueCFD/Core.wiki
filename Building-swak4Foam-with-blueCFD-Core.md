@@ -7,6 +7,9 @@ Please keep in mind that [our port of swak4Foam](https://github.com/blueCFD/swak
 must be used in order to properly compile with blueCFD-Core, due to several
 changes that were done when porting OpenFOAM to Windows.
 
+For any problems compiling swak4Foam with blueCFD-Core, please report it here:
+https://github.com/blueCFD/Core/issues
+
 Topics:
 * [Building with blueCFD-Core 2016](#building-with-bluecfd-core-2016)
 * [Building with blueCFD-Core 2017](#building-with-bluecfd-core-2017)
