@@ -1,6 +1,11 @@
 # Description
 
-This wiki page provides information on how to download and build [swak4Foam](http://openfoamwiki.net/index.php/Contrib/swak4Foam) with blueCFD-Core 2016 and 2017.
+This wiki page provides information on how to download and build
+[swak4Foam](http://openfoamwiki.net/index.php/Contrib/swak4Foam) with blueCFD-Core 2016 and 2017.
+
+Please keep in mind that [our port of swak4Foam](https://github.com/blueCFD/swak4Foam-dev)
+must be used in order to properly compile with blueCFD-Core, due to several
+changes that were done when porting OpenFOAM to Windows.
 
 Topics:
 * [Building with blueCFD-Core 2016](#building-with-bluecfd-core-2016)
@@ -63,7 +68,66 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
 
 7. If all goes well, it should show the following output:
    ```
-   TODO
+   Previously compiled for OpenFOAM (4.x)
+   Reading variables from 'swakConfiguration'
+   Checking swak4Foam-version and generating file
+   Swak version is 0.4.2
+   Bison is version 3.0.4
+   Flex is version 2.6.0 (Minor version: 0)
+   OpenFOAM-version: Major 4 Minor 0 Patch 0 (-1 == x / 0) Fork: openfoam
+   No change to swak4FoamParsers/foamVersion4swak.H
+   wmake libso swak4FoamParsers
+   wmake libso swakLagrangianParser
+   wmake libso groovyBC
+   wmake libso swakFunctionObjects
+   wmake libso simpleFunctionObjects
+   wmake libso simpleLagrangianFunctionObjects
+   wmake libso simpleSearchableSurfaces
+   wmake libso simpleSwakFunctionObjects
+   wmake libso swakTopoSources
+   wmake libso swakDynamicMesh
+   wmake libso swakSourceFields
+   Compiling swakFvOptions
+   wmake libso swakFvOptions
+   wmake libso swakStateMachine
+   wmake libso groovyStandardBCs
+   wmake libso swakPythonIntegration
+   wmake libso swakChemistryModelFunctionPlugin
+   wmake libso swakDynamicMeshFunctionPlugin
+   wmake libso swakFvcSchemesFunctionPlugin
+   wmake libso swakLagrangianCloudSourcesFunctionPlugin
+   wmake libso swakLocalCalculationsFunctionPlugin
+   wmake libso swakMeshQualityFunctionPlugin
+   wmake libso swakMeshWaveFunctionPlugin
+   wmake libso swakMRFFunctionPlugin
+   wmake libso swakQuantileFunctionPlugin
+   wmake libso swakRadiationModelFunctionPlugin
+   wmake libso swakRandomFunctionPlugin
+   wmake libso swakShiftFieldFunctionPlugin
+   wmake libso swakSurfacesAndSetsFunctionPlugin
+   wmake libso swakThermoTurbFunctionPlugin
+   wmake libso swakTransportTurbFunctionPlugin
+   wmake libso swakVelocityFunctionPlugin
+   wmake libso coalCloudAdaptor
+
+   If you have your own function-plugins you can specify them using the SWAK_USER_PLUGINS environment variable and they would be compiled now. If you don't know what this means: don't bother. You propably don't need it
+
+   wmake libso simpleCloudFunctionObjects
+   wmake libso swakCloudFunctionObjects
+   wmake calcNonUniformOffsetsForMapped
+   wmake fieldReport
+   wmake funkyDoCalc
+   wmake funkyPythonPostproc
+   wmake funkySetAreaFields
+   wmake funkySetBoundaryField
+   wmake funkySetFields
+   wmake funkySetLagrangianField
+   wmake funkyWarpMesh
+   wmake replayTransientBC
+   wmake writeBoundarySubfields
+
+
+   If you want to use swakCoded-function object or compile software based on swak set the environment variable SWAK4FOAM_SRC to /home/ofuser/blueCFD/ofuser-of5/swak4Foam/Libraries (most people will be fine without setting that variable)
    ```
 
    1. If your run does not end with an output similar to the above, then please run:
