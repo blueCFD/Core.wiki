@@ -47,7 +47,7 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
    ./Allwmake > log.make 2>&1
    ```
 
-   * It takes around 30 minutes to build with 4 cores on an i5-6600.
+   * It takes around 40 minutes to build with 4 cores on an i5-6600.
 
    * **Optional:** If you using more than one core are running it again, to
      overcome some _multi-core racing conditions_:
@@ -66,7 +66,7 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
    TODO
    ```
 
-   1. If it does not end with this message, then please run:
+   1. If your run does not end with an output similar to the above, then please run:
 
      ```
      gzip < log.make > log.make.gz
@@ -104,7 +104,7 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2017:
    ```
 
 6. **Optional:** Choose to use all cores in your machine to build swak4Foam,
-   although it might need a lot of RAM (roughly 2 to 4GB per core):
+   although it might need a lot of RAM (roughly 2GB per core):
    ```
    wmMC
    ```
@@ -114,7 +114,7 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2017:
    ./Allwmake > log.make 2>&1
    ```
 
-   * It takes around 30 minutes to build with 4 cores on an i5-6600.
+   * It takes around 40 minutes to build with 4 cores on an i5-6600.
 
    * **Optional:** If you using more than one core are running it again, to
      overcome some _multi-core racing conditions_:
@@ -130,10 +130,69 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2017:
 
 7. If all goes well, it should show the following output:
    ```
-   TODO
+   Previously compiled for OpenFOAM (5.x)
+   Reading variables from 'swakConfiguration'
+   Checking swak4Foam-version and generating file
+   Swak version is 0.4.2
+   Bison is version 3.0.4
+   Flex is version 2.6.4 (Minor version: 4)
+   OpenFOAM-version: Major 5 Minor 0 Patch 0 (-1 == x / 0) Fork: openfoam
+   No change to swak4FoamParsers/foamVersion4swak.H
+   wmake libso swak4FoamParsers
+   wmake libso swakLagrangianParser
+   wmake libso groovyBC
+   wmake libso swakFunctionObjects
+   wmake libso simpleFunctionObjects
+   wmake libso simpleLagrangianFunctionObjects
+   wmake libso simpleSearchableSurfaces
+   wmake libso simpleSwakFunctionObjects
+   wmake libso swakTopoSources
+   wmake libso swakDynamicMesh
+   wmake libso swakSourceFields
+   Compiling swakFvOptions
+   wmake libso swakFvOptions
+   wmake libso swakStateMachine
+   wmake libso groovyStandardBCs
+   wmake libso swakPythonIntegration
+   wmake libso swakChemistryModelFunctionPlugin
+   wmake libso swakDynamicMeshFunctionPlugin
+   wmake libso swakFvcSchemesFunctionPlugin
+   wmake libso swakLagrangianCloudSourcesFunctionPlugin
+   wmake libso swakLocalCalculationsFunctionPlugin
+   wmake libso swakMeshQualityFunctionPlugin
+   wmake libso swakMeshWaveFunctionPlugin
+   wmake libso swakMRFFunctionPlugin
+   wmake libso swakQuantileFunctionPlugin
+   wmake libso swakRadiationModelFunctionPlugin
+   wmake libso swakRandomFunctionPlugin
+   wmake libso swakShiftFieldFunctionPlugin
+   wmake libso swakSurfacesAndSetsFunctionPlugin
+   wmake libso swakThermoTurbFunctionPlugin
+   wmake libso swakTransportTurbFunctionPlugin
+   wmake libso swakVelocityFunctionPlugin
+   wmake libso coalCloudAdaptor
+
+   If you have your own function-plugins you can specify them using the SWAK_USER_PLUGINS environment variable and they would be compiled now. If you don't know what this means: don't bother. You propably don't need it
+
+   wmake libso simpleCloudFunctionObjects
+   wmake libso swakCloudFunctionObjects
+   wmake calcNonUniformOffsetsForMapped
+   wmake fieldReport
+   wmake funkyDoCalc
+   wmake funkyPythonPostproc
+   wmake funkySetAreaFields
+   wmake funkySetBoundaryField
+   wmake funkySetFields
+   wmake funkySetLagrangianField
+   wmake funkyWarpMesh
+   wmake replayTransientBC
+   wmake writeBoundarySubfields
+
+
+   If you want to use swakCoded-function object or compile software based on swak set the environment variable SWAK4FOAM_SRC to /home/ofuser/blueCFD/ofuser-of5/swak4Foam/Libraries (most people will be fine without setting that variable)
    ```
 
-   1. If it does not end with this message, then please run:
+   1. If your run does not end with an output similar to the above, then please run:
 
      ```
      gzip < log.make > log.make.gz
