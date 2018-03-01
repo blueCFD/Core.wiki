@@ -47,6 +47,14 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
    ./Allwmake > log.make 2>&1
    ```
 
+   * It takes around 30 minutes to build with 4 cores on an i5-6600.
+
+   * **Optional:** If you using more than one core are running it again, to
+     overcome some _multi-core racing conditions_:
+     ```
+     ./Allwmake > log.make 2>&1
+     ```
+
 6. Run it again, to get a summary of the build:
 
    ```
@@ -96,15 +104,23 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2017:
    ```
 
 6. **Optional:** Choose to use all cores in your machine to build swak4Foam,
-   although it might need a lot of RAM (roughly 2GB per core):
+   although it might need a lot of RAM (roughly 2 to 4GB per core):
    ```
    wmMC
    ```
 
-5. Build swak4Foam by running:
+7. Build swak4Foam by running:
    ```
    ./Allwmake > log.make 2>&1
    ```
+
+   * It takes around 30 minutes to build with 4 cores on an i5-6600.
+
+   * **Optional:** If you using more than one core are running it again, to
+     overcome some _multi-core racing conditions_:
+     ```
+     ./Allwmake > log.make 2>&1
+     ```
 
 6. Run it again, to get a summary of the build:
 
