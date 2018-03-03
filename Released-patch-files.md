@@ -1,6 +1,10 @@
 # Introduction
-In this page are listed the patch files that are available for each one of the binary releases.
+In this page are listed the patch files that are available for each one of the binary releases:
 
+* [blueCFD-Core 2016-1](#bluecfd-core-2016-1)
+* [blueCFD-Core 2016-2](#bluecfd-core-2016-2)
+* [blueCFD-Core 2017-1](#bluecfd-core-2017-1)
+* [blueCFD-Core 2017-2](#bluecfd-core-2017-2)
 
 # blueCFD-Core 2016-1
 

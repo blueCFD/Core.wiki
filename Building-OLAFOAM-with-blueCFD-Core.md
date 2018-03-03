@@ -2,6 +2,9 @@
 
 This wiki page provides information on how to download and build [OLAFOAM](https://github.com/phicau/OLAFOAM) with blueCFD-Core 2016 and 2017.
 
+**WARNING** This page will be replaced for the instructions to build **olaFlow**, as
+soon as available.
+
 Topics:
 * [Setting up matplotlib and PyLab in blueCFD-Core](#setting-up-matplotlib-and-pylab-in-bluecfd-core)
 * [How to download and build OLAFOAM with blueCFD-Core](#how-to-download-and-build-olafoam-with-bluecfd-core)

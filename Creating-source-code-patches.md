@@ -1,6 +1,7 @@
 * [Introduction](#introduction)
 * [How to create a patch file](#how-to-create-a-patch-file)
   * [Example case: Creating detailed patch files for OpenFOAM 4.x *vs* blueCFD-Core 2016-1](#example-case:-creating-detailed-patch-files-for-openfoam-4x-vs-bluecfd-core-2016-1)
+  * [Example case: Creating detailed patch files for OpenFOAM 5.x *vs* blueCFD-Core 2017-2](#example-case:-creating-detailed-patch-files-for-openfoam-5x-*vs*-bluecfd-core-2017-2)
 
 
 # Introduction
