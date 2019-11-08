@@ -22,7 +22,7 @@ were only confirmed to work with blueCFD-Core 2016-2.
 
 Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
 
-1. Start the blueCFD-Core terminal.
+1. Set-up the build environment as documented here: [Work environment for blueCFD-Core 2016-2 and 2017](Quick-notes-on-how-to-update-build#work-environment-for-bluecfd-core-2016-2-and-2017) - and start the blueCFD-Core terminal, as instructed there.
 
 2. Run the following command, to switch to the default OpenFOAM-assigned user folder:
    ```
@@ -167,7 +167,7 @@ Follow these steps to download and build swak4Foam with blueCFD-Core 2016-2:
 
 Follow these steps to download and build swak4Foam with blueCFD-Core 2017:
 
-1. Start the blueCFD-Core terminal.
+1. Set-up the build environment as documented here: [Work environment for blueCFD-Core 2016-2 and 2017](Quick-notes-on-how-to-update-build#work-environment-for-bluecfd-core-2016-2-and-2017) - and start the blueCFD-Core terminal, as instructed there.
 
 2. Run the following command, to switch to the default OpenFOAM-assigned user folder:
    ```
