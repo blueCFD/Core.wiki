@@ -30,3 +30,10 @@ do
 
 done
 ```
+
+After it's completed with success:
+```
+git checkout blueCFD-Core-dev
+git merge tmp
+git branch -d tmp
+```
