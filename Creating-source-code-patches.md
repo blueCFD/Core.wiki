@@ -2,6 +2,7 @@
 * [How to create a patch file](#how-to-create-a-patch-file)
   * [Example case: Creating detailed patch files for OpenFOAM 4.x *vs* blueCFD-Core 2016-1](#example-case:-creating-detailed-patch-files-for-openfoam-4x-vs-bluecfd-core-2016-1)
   * [Example case: Creating detailed patch files for OpenFOAM 5.x *vs* blueCFD-Core 2017-2](#example-case:-creating-detailed-patch-files-for-openfoam-5x-*vs*-bluecfd-core-2017-2)
+  * [Example case: Creating detailed patch files for OpenFOAM 8 *vs* blueCFD-Core 2020-1](#example-case:-creating-detailed-patch-files-for-openfoam-8-*vs*-bluecfd-core-2020-1)
 
 
 # Introduction
@@ -64,4 +65,25 @@ gzip < ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch > ThirdParty
 
 sha1sum OpenFOAM-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz
 sha1sum ThirdParty-5.x...blueCFD-Core-5.x__blueCFD-Core-2017-2.patch.gz
+```
+
+## Example case: Creating detailed patch files for OpenFOAM 8 *vs* blueCFD-Core 2020-1
+
+Commands used for getting patches:
+
+```
+cd OpenFOAM-8
+git checkout blueCFD-Core-8
+git diff -M20% --patience -C20% --find-copies-harder -l1000000 OpenFOAM-8 > ../patches/OpenFOAM-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch
+
+cd ../ThirdParty-8
+git checkout blueCFD-Core-8
+git diff --patience --diff-filter=ACMRTUXB OpenFOAM-8 > ../patches/ThirdParty-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch
+
+cd ../patches/
+gzip < OpenFOAM-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch > OpenFOAM-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch.gz
+gzip < ThirdParty-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch > ThirdParty-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch.gz
+
+sha1sum OpenFOAM-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch.gz
+sha1sum ThirdParty-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch.gz
 ```
