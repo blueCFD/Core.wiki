@@ -4,6 +4,7 @@ References:
 * MSYS2 Wiki - Installation instructions: https://www.msys2.org/wiki/MSYS2-installation/
 * Download the MSys2 installer from here: http://repo.msys2.org/distrib/x86_64/
 * Install at `X:\msys64`
+* Last tested: 5th July 2024
 
 Once installed, make sure to start the MSYS2 Shell (`Start -> Programs -> MSYS2 -> MSYS2 Shell`) and follow the update steps from here: https://www.msys2.org/wiki/MSYS2-installation/#iii-updating-packages
 
