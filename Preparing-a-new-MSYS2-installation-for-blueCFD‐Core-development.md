@@ -20,10 +20,16 @@ Start the MINGW64 Shell and install the following packages:
 
     It will ask if all of the members for the group `mingw-w64-x86_64-toolchain` are to be installed, to which you can simply press the Enter key to continue.
 
-2. For 3rd party software:
+2. For the basic 3rd party software:
 
     ```
     pacman -S mingw64/mingw-w64-x86_64-cmake mingw64/mingw-w64-x86_64-extra-cmake-modules mingw64/mingw-w64-x86_64-meld3 svn p7zip tree doxygen man  mingw64/mingw-w64-x86_64-gnuplot bc
+    ```
+
+3. For the parallel libraries 3rd party software:
+
+    ```
+    pacman -S mingw64/mingw-w64-x86_64-metis mingw64/mingw-w64-x86_64-parmetis mingw64/mingw-w64-x86_64-scotch 
     ```
 
 # Related issues
