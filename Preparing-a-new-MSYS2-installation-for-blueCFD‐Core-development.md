@@ -15,7 +15,7 @@ Start the MINGW64 Shell and install the following packages:
 1. For essentials:
 
     ```
-    pacman -S mingw-w64-x86_64-toolchain flex bison mingw64/mingw-w64-x86_64-zlib mingw64/mingw-w64-x86_64-readline mingw64/mingw-w64-x86_64-ncurses mingw64/mingw-w64-x86_64-boost mingw64/mingw-w64-x86_64-gmp mingw64/mingw-w64-x86_64-mpfr mingw64/mingw-w64-x86_64-cgal mingw64/mingw-w64-x86_64-eigen3 tar wget patch make unzip diffutils git
+    pacman -S mingw-w64-x86_64-toolchain flex bison mingw64/mingw-w64-x86_64-zlib mingw64/mingw-w64-x86_64-readline mingw64/mingw-w64-x86_64-ncurses mingw64/mingw-w64-x86_64-boost mingw64/mingw-w64-x86_64-gmp mingw64/mingw-w64-x86_64-mpfr mingw64/mingw-w64-x86_64-cgal mingw64/mingw-w64-x86_64-eigen3 tar wget patch make unzip diffutils git procps-ng
     ```
 
     It will ask if all of the members for the group `mingw-w64-x86_64-toolchain` are to be installed, to which you can simply press the Enter key to continue.
