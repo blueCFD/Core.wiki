@@ -128,3 +128,70 @@ instructed here:
 [Quick notes on how to update build](Quick-notes-on-how-to-update-build) - 
 although this is a considerably time-consuming effort to rebuild from source
 code, but at least it will get you the latest bug fixes..
+
+# Using `wmakeListAllIncludedLibraries` to revise the list of necessary libraries
+
+**WARNING**: Only fully operational as of blueCFD-Core 2024-1.
+
+When compiling libraries and applications for Windows, it is strictly necessary to list all libraries that it should link to. For this purpose, the script `wmakeListAllIncludedLibraries` has been introduced into blueCFD-Core's port for adding the necessary library dependencies, based on the libraries being included to search for headers.
+
+Usage examples:
+
+* With a library or application (e.g. on OpenFOAM 12):
+
+    ```
+    sol
+    cd chemFoam
+    wmakeListAllIncludedLibraries
+    ```
+
+    * It added the following to the file `Make/options`:
+
+        ```
+        EXE_LIBS += \
+            -lfluidThermophysicalModels \
+            -lphysicalProperties \
+            -lspecie \
+            -lmulticomponentThermophysicalModels \
+            -lODE \
+        ```
+
+* With a dynamic code template file (e.g. on OpenFOAM 12):
+
+    ```
+    foam
+    cd etc/codeTemplates/dynamicCode
+    wmakeListAllIncludedLibraries fluidThermo
+    ```
+
+    * It added the following to the file `fluidThermo`:
+
+        ```
+        LIB_LIBS += \
+            -lphysicalProperties \
+            -lspecie \
+            -lthermophysicalProperties \
+            -lfluidThermophysicalModels \
+            -lfiniteVolume
+        ```
+
+    * Which needs to be moved into the correct section of the file:
+
+        ```
+        codeOptions
+        #{
+        EXE_INC = \
+            -I$(LIB_SRC)/physicalProperties/lnInclude \
+            -I$(LIB_SRC)/thermophysicalModels/specie/lnInclude \
+            -I$(LIB_SRC)/thermophysicalModels/thermophysicalProperties/lnInclude \
+            -I$(LIB_SRC)/thermophysicalModels/basic/lnInclude \
+            -I$(LIB_SRC)/finiteVolume/lnInclude
+
+        LIB_LIBS += \
+            -lphysicalProperties \
+            -lspecie \
+            -lthermophysicalProperties \
+            -lfluidThermophysicalModels \
+            -lfiniteVolume
+        #};
+        ```
