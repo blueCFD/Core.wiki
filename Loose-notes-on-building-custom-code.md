@@ -2,6 +2,7 @@
 * [Introduction](#introduction)
 * [Adapting code](#adapting-code)
 * [Bug fix for `wmakeVerifyExeDependencies` in blueCFD-Core 2016-1](#bug-fix-for-wmakeverifyexedependencies-in-bluecfd-core-2016-1)
+* [Using `wmakeListAllIncludedLibraries` to revise the list of necessary libraries](#using-wmakelistallincludedlibraries-to-revise-the-list-of-necessary-libraries)
 
 
 # Preface
