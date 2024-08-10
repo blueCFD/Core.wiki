@@ -32,6 +32,21 @@ Start the MINGW64 Shell and install the following packages:
     pacman -S mingw64/mingw-w64-x86_64-metis mingw64/mingw-w64-x86_64-parmetis mingw64/mingw-w64-x86_64-scotch 
     ```
 
+# Preparing Git for cloning the repositories on this project
+
+The following commands should be used to configure, in case you want to set it globally:
+{code}
+git config --global set core.autocrlf off
+git config --global set core.safecrlf true
+git config --global set core.longpaths true
+{code}
+
+Or in case you only want to do it to the repositories to be cloned:
+{code}
+git clone --config core.autocrlf=off --config core.safecrlf=true --config core.longpaths=true ...
+{code}
+
+
 # Related issues
 
 1. See Issue #58 for the first time this was documented in out issue tracker: [Issue #58 - Step #4](https://github.com/blueCFD/Core/issues/58#issuecomment-329521073)
