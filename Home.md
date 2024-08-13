@@ -24,6 +24,7 @@ below the list of pages organized by topic:
 
   * [Creating source code patches](Creating-source-code-patches)
   * [Released patch files](Released-patch-files)
+  * [Known Working Tutorials](Known-Working-Tutorials)
 
 * Valuable instructions for system administrators:
   * [Command line installation options for blueCFD Core installers](Command-line-installation-options-for-blueCFD-Core-installers)
