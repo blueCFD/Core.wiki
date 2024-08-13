@@ -1,0 +1,47 @@
+# Introduction
+
+This page is dedicated to tracking the tutorial cases that are known to be working on each version of blueCFD-Core, when compared to the same tutorials using the official [OpenFOAM](http://www.openfoam.org/) version running on Linux.
+
+For older versions of blueCFD-Core (2.0, 2.1 and 2.3), please refer to the following page: [KnownWorkingTutorials at blueCFD-SingleCore Wiki](https://sourceforge.net/p/bluecfd-sc/wiki/KnownWorkingTutorials/)
+
+Versions:
+* [blueCFD-Core 2024-1](#bluecfd-core-2024-1)
+* [blueCFD-Core 2020-1](#bluecfd-core-2020-1)
+* [blueCFD-Core 2017-2](#bluecfd-core-2017-2)
+* [blueCFD-Core 2017-1](#bluecfd-core-2017-1)
+* [blueCFD-Core 2016-2](#bluecfd-core-2016-2)
+* [blueCFD-Core 2016-1](#bluecfd-core-2016-1)
+
+
+# blueCFD-Core 2024-1
+
+1. All tutorial cases run without problems and seem to give identical results (comparison was done manually between log files for a few tutorial cases).
+2. However, even though support for long file and folder paths for building source code has been improved in this version, some tutorial cases will require very long folder names (e.g. `multiphaseEuler/pipeBend`). If you are using a Windows version that does not support old 8.3 naming protocol (e.g. Windows Server does not have this turned on by default), then see the instructions to turn on this feature, as documented here: [Q&A #253 -  Enabling support for the old 8.3 filename and extension format](https://github.com/blueCFD/Core/discussions/253)
+
+# blueCFD-Core 2020-1
+
+The tutorials known to not work are listed in the following reports:
+- [Tutorial cases that fail in blueCFD-Core 2020-1 - Issue #171](https://github.com/blueCFD/Core/issues/171)
+- [Bugs found in OpenFOAM 8 during development of blueCFD-Core 2020-1 #172 - Issue #172](https://github.com/blueCFD/Core/issues/172)
+
+# blueCFD-Core 2017-2
+
+**TODO**
+
+# blueCFD-Core 2017-1
+
+**TODO**
+
+
+# blueCFD-Core 2016-2
+
+The tutorials known to not work are listed in the following reports:
+- [CompressibleInterDyMFoam tutorial case fail to pass the test - Issue #22](https://github.com/blueCFD/Core/issues/22)
+- [pimpleDyfoam crashes - Issue #45](https://github.com/blueCFD/Core/issues/45)
+
+
+# blueCFD-Core 2016-1
+
+The tutorials known to not work are listed in the following reports:
+- [CompressibleInterDyMFoam tutorial case fail to pass the test - Issue #22](https://github.com/blueCFD/Core/issues/22)
+- [pimpleDyfoam crashes - Issue #45](https://github.com/blueCFD/Core/issues/45)
