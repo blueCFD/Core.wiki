@@ -4,7 +4,7 @@ This page is dedicated to tracking the tutorial cases that are known to be worki
 
 For older versions of blueCFD-Core (2.0, 2.1 and 2.3), please refer to the following page: [KnownWorkingTutorials at blueCFD-SingleCore Wiki](https://sourceforge.net/p/bluecfd-sc/wiki/KnownWorkingTutorials/)
 
-Versions:
+**Versions**:
 * [blueCFD-Core 2024-1](#bluecfd-core-2024-1)
 * [blueCFD-Core 2020-1](#bluecfd-core-2020-1)
 * [blueCFD-Core 2017-2](#bluecfd-core-2017-2)
@@ -23,14 +23,19 @@ Versions:
 The tutorials known to not work are listed in the following reports:
 - [Tutorial cases that fail in blueCFD-Core 2020-1 - Issue #171](https://github.com/blueCFD/Core/issues/171)
 - [Bugs found in OpenFOAM 8 during development of blueCFD-Core 2020-1 #172 - Issue #172](https://github.com/blueCFD/Core/issues/172)
+- [File naming problems for lagrangian particle fields - Issue #1](https://github.com/blueCFD/Core/issues/1) - affects all tutorial cases with Lagrangian modelling, but still allows to run them.
+
 
 # blueCFD-Core 2017-2
 
-**TODO**
+The tutorials known to not work are listed in the following reports:
+- [File naming problems for lagrangian particle fields - Issue #1](https://github.com/blueCFD/Core/issues/1) - affects all tutorial cases with Lagrangian modelling, but still allows to run them.
+
 
 # blueCFD-Core 2017-1
 
-**TODO**
+The tutorials known to not work are listed in the following reports:
+- [File naming problems for lagrangian particle fields - Issue #1](https://github.com/blueCFD/Core/issues/1) - affects all tutorial cases with Lagrangian modelling, but still allows to run them.
 
 
 # blueCFD-Core 2016-2
@@ -38,6 +43,7 @@ The tutorials known to not work are listed in the following reports:
 The tutorials known to not work are listed in the following reports:
 - [CompressibleInterDyMFoam tutorial case fail to pass the test - Issue #22](https://github.com/blueCFD/Core/issues/22)
 - [pimpleDyfoam crashes - Issue #45](https://github.com/blueCFD/Core/issues/45)
+- [File naming problems for lagrangian particle fields - Issue #1](https://github.com/blueCFD/Core/issues/1) - affects all tutorial cases with Lagrangian modelling, but still allows to run them.
 
 
 # blueCFD-Core 2016-1
@@ -45,3 +51,6 @@ The tutorials known to not work are listed in the following reports:
 The tutorials known to not work are listed in the following reports:
 - [CompressibleInterDyMFoam tutorial case fail to pass the test - Issue #22](https://github.com/blueCFD/Core/issues/22)
 - [pimpleDyfoam crashes - Issue #45](https://github.com/blueCFD/Core/issues/45)
+- ['multiphase/interDyMFoam/ras/mixerVesselAMI' generates refinement data that is invalid - Issue #51](https://github.com/blueCFD/Core/issues/51)
+- [File naming problems for lagrangian particle fields - Issue #1](https://github.com/blueCFD/Core/issues/1) - affects all tutorial cases with Lagrangian modelling, but still allows to run them.
+
