@@ -11,6 +11,7 @@ below the list of pages organized by topic:
 * Instructions on how to build (install) community projects with blueCFD-Core:
   * [Building OLAFOAM with blueCFD Core](Building-OLAFOAM-with-blueCFD-Core)
   * [Building swak4Foam with blueCFD Core](Building-swak4Foam-with-blueCFD-Core)
+  * [Building cfMesh with blueCFD Core](Building-cfMesh-with-blueCFD-Core)
   * If you want more, open a report on the [blueCFD-Core Issue Tracker](https://github.com/blueCFD/Core/issues).
 
 * Instructions on how to do more with the OpenFOAM's source code in blueCFD-Core:
