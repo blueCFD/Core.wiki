@@ -16,6 +16,7 @@ below the list of pages organized by topic:
 * Instructions on how to do more with the OpenFOAM's source code in blueCFD-Core:
   * [Loose notes on building custom code](Loose-notes-on-building-custom-code)
   * [Quick notes on how to update build](Quick-notes-on-how-to-update-build)
+  * [Preparing a new MSYS2 installation for blueCFD‐Core development](Preparing-a-new-MSYS2-installation-for-blueCFD%E2%80%90Core-development)
 
 * For the adamant users that want to port OpenFOAM to Windows on their own
   and/or that want to collaborate with the blueCFD-Core project:
