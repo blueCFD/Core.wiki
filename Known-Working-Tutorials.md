@@ -15,8 +15,14 @@ For older versions of blueCFD-Core (2.0, 2.1 and 2.3), please refer to the follo
 
 # blueCFD-Core 2024-1
 
-1. All tutorial cases run without problems and seem to give identical results (comparison was done manually between log files for a few tutorial cases).
+1. Almost all tutorial cases run without problems and seem to give identical results (comparison was done manually between log files for a few tutorial cases).
+
 2. However, even though support for long file and folder paths for building source code has been improved in this version, some tutorial cases will require very long folder names (e.g. `multiphaseEuler/pipeBend`). If you are using a Windows version that does not support old 8.3 naming protocol (e.g. Windows Server does not have this turned on by default), then see the instructions to turn on this feature, as documented here: [Q&A #253 -  Enabling support for the old 8.3 filename and extension format](https://github.com/blueCFD/Core/discussions/253)
+
+3. Exceptions of tutorials which fail:
+
+    a. `compressibleVoF/depthCharge2D` crashes due to temperatures going below 100K. Unclear if due to a specific compiler optimization.
+
 
 # blueCFD-Core 2020-1
 
