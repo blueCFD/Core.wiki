@@ -29,8 +29,15 @@ Start the MINGW64 Shell and install the following packages:
 3. For the parallel libraries 3rd party software:
 
     ```
-    pacman -S mingw64/mingw-w64-x86_64-metis mingw64/mingw-w64-x86_64-parmetis mingw64/mingw-w64-x86_64-scotch 
+    pacman -S mingw64/mingw-w64-x86_64-metis mingw64/mingw-w64-x86_64-parmetis
     ```
+
+4. It is also possible to install Scotch and PTScotch from MSYS2, but it was not a supported version by OpenFOAM (tests revealed that 7.0.4 would lead to stalling/stopping `snappyHexMesh`). Nonetheless, it can be installed with this command:
+
+    ```
+    pacman -S mingw64/mingw-w64-x86_64-scotch 
+    ```
+
 
 # Preparing Git for cloning the repositories on this project
 
