@@ -4,7 +4,7 @@ References:
 * MSYS2 Wiki - Installation instructions: https://www.msys2.org/wiki/MSYS2-installation/
 * Download the MSys2 installer from here: http://repo.msys2.org/distrib/x86_64/
 * Install at `X:\msys64`
-* Last tested: 5th July 2024
+* Last tested: 14th August 2024, for blueCFD-Core 2024
 
 Once installed, make sure to start the MSYS2 Shell (`Start -> Programs -> MSYS2 -> MSYS2 Shell`) and follow the update steps from here: https://www.msys2.org/wiki/MSYS2-installation/#iii-updating-packages
 
@@ -15,7 +15,7 @@ Start the MINGW64 Shell and install the following packages:
 1. For essentials:
 
     ```
-    pacman -S mingw-w64-x86_64-toolchain flex bison mingw64/mingw-w64-x86_64-zlib mingw64/mingw-w64-x86_64-readline mingw64/mingw-w64-x86_64-ncurses mingw64/mingw-w64-x86_64-boost mingw64/mingw-w64-x86_64-gmp mingw64/mingw-w64-x86_64-mpfr mingw64/mingw-w64-x86_64-cgal mingw64/mingw-w64-x86_64-eigen3 tar wget patch make unzip diffutils git procps-ng
+    pacman -S mingw-w64-x86_64-toolchain flex bison mingw64/mingw-w64-x86_64-zlib mingw64/mingw-w64-x86_64-readline mingw64/mingw-w64-x86_64-ncurses mingw64/mingw-w64-x86_64-gmp mingw64/mingw-w64-x86_64-mpfr mingw64/mingw-w64-x86_64-eigen3 tar wget patch make unzip diffutils git procps-ng
     ```
 
     It will ask if all of the members for the group `mingw-w64-x86_64-toolchain` are to be installed, to which you can simply press the Enter key to continue.
@@ -32,7 +32,18 @@ Start the MINGW64 Shell and install the following packages:
     pacman -S mingw64/mingw-w64-x86_64-metis mingw64/mingw-w64-x86_64-parmetis
     ```
 
-4. It is also possible to install Scotch and PTScotch from MSYS2, but it was not a supported version by OpenFOAM (tests revealed that 7.0.4 would lead to stalling/stopping `snappyHexMesh`). Nonetheless, it can be installed with this command:
+
+## Essential packages for blueCFD-Core 2020 and older
+
+* For blueCFD-Core 2020, the following were also used:
+
+    ```
+    pacman -S mingw64/mingw-w64-x86_64-boost mingw64/mingw-w64-x86_64-cgal
+    ```
+
+## Packages which can be installed but don't work as expected yet
+
+1. It is also possible to install Scotch and PTScotch from MSYS2, but it was not a supported version by OpenFOAM (tests revealed that 7.0.4 would lead to stalling/stopping `snappyHexMesh`). Nonetheless, it can be installed with this command:
 
     ```
     pacman -S mingw64/mingw-w64-x86_64-scotch 
