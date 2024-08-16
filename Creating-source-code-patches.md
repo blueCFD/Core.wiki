@@ -3,6 +3,7 @@
   * [Example case: Creating detailed patch files for OpenFOAM 4.x *vs* blueCFD-Core 2016-1](#example-case-creating-detailed-patch-files-for-openfoam-4x-vs-bluecfd-core-2016-1)
   * [Example case: Creating detailed patch files for OpenFOAM 5.x *vs* blueCFD-Core 2017-2](#example-case-creating-detailed-patch-files-for-openfoam-5x-vs-bluecfd-core-2017-2)
   * [Example case: Creating detailed patch files for OpenFOAM 8 *vs* blueCFD-Core 2020-1](#example-case-creating-detailed-patch-files-for-openfoam-8-vs-bluecfd-core-2020-1)
+  * [Example case: Creating detailed patch files for OpenFOAM 12 *vs* blueCFD-Core 2024-1](#example-case-creating-detailed-patch-files-for-openfoam-12-vs-bluecfd-core-2024-1)
 
 
 # Introduction
@@ -86,4 +87,31 @@ gzip < ThirdParty-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch > ThirdParty-8..
 
 sha1sum OpenFOAM-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch.gz
 sha1sum ThirdParty-8...blueCFD-Core-8__blueCFD-Core-2020-1.patch.gz
+```
+
+
+## Example case: Creating detailed patch files for OpenFOAM 12 *vs* blueCFD-Core 2024-1
+
+Commands used for getting patches:
+
+```
+OFV=OpenFOAM-12
+TPV=ThirdParty-12
+BCV=blueCFD-Core-12
+BCMV=blueCFD-Core-2024-1
+
+cd ${OFV}
+git checkout ${BCV}
+git diff -M20% --patience -C20% --find-copies-harder -l1000000 ${OFV} > ../patches/${OFV}...${BCV}__${BCMV}.patch
+
+cd ../${TPV}
+git checkout ${BCV}
+git diff --patience --diff-filter=ACMRTUXB ${OFV} > ../patches/${TPV}...${BCV}__${BCMV}.patch
+
+cd ../patches/
+gzip < ${OFV}...${BCV}__${BCMV}.patch > ${OFV}...${BCV}__${BCMV}.patch.gz
+gzip < ${TPV}...${BCV}__${BCMV}.patch > ${TPV}...${BCV}__${BCMV}.patch.gz
+
+sha1sum ${OFV}...${BCV}__${BCMV}.patch.gz
+sha1sum ${TPV}...${BCV}__${BCMV}.patch.gz
 ```
