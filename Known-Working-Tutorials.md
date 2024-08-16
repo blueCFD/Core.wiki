@@ -19,9 +19,13 @@ For older versions of blueCFD-Core (2.0, 2.1 and 2.3), please refer to the follo
 
 2. However, even though support for long file and folder paths for building source code has been improved in this version, some tutorial cases will require very long folder names (e.g. `multiphaseEuler/pipeBend`). If you are using a Windows version that does not support old 8.3 naming protocol (e.g. Windows Server does not have this turned on by default), then see the instructions to turn on this feature, as documented here: [Q&A #253 -  Enabling support for the old 8.3 filename and extension format](https://github.com/blueCFD/Core/discussions/253)
 
-3. Exceptions of tutorials which fail:
+3. Exceptions, namely tutorials which have failed:
 
     a. `compressibleVoF/depthCharge2D` crashes due to temperatures going below 100K. Unclear if due to a specific compiler optimization.
+
+    b. `multiRegion/CHT/notchedRoller` crashes due to failing to communicate with MS-MPI's SMPD, but only happens when using one of our internal testing loops. It works well when running manually and when using OpenFOAM's `Alltest` script.
+
+    b. `multiphaseEuler/titaniaSynthesis*` also crashes due to failing to communicate with MS-MPI's SMPD, but only happens when using the same internal testing loop. It works well when running manually and when using OpenFOAM's `Alltest` script.
 
 
 # blueCFD-Core 2020-1
