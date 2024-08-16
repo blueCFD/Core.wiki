@@ -20,7 +20,7 @@ For example:
       git diff -M20% --patience -C20% --find-copies-harder -l1000000 OpenFOAM-4.x
       ```
 
-  * Similarly can be done for the folder `ThirdParty-4.x`, but in this case we don't need to pick-up file renames in detail, but we do need to ignore files that were deleted, namely the `ParaView-5.0.1` folder that isn't used on Windows at the moment. So first make sure to checkout the branch {{blueCFD-Core-4.x}} and then use the following command line for getting the main differences:
+  * Similarly can be done for the folder `ThirdParty-4.x`, but in this case we don't need to pick-up file renames in detail, but we do need to ignore files that were deleted, namely the `ParaView-5.0.1` folder that isn't used on Windows at the moment. So first make sure to checkout the branch `blueCFD-Core-4.x` and then use the following command line for getting the main differences:
 
       ```
       git diff --patience --diff-filter=ACMRTUXB OpenFOAM-4.x
