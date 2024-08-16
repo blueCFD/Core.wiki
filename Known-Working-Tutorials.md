@@ -21,11 +21,9 @@ For older versions of blueCFD-Core (2.0, 2.1 and 2.3), please refer to the follo
 
 3. Exceptions, namely tutorials which have failed:
 
-    a. `compressibleVoF/depthCharge2D` crashes due to temperatures going below 100K. Unclear if due to a specific compiler optimization.
+    a. `compressibleVoF/depthCharge2D` crashes due to temperatures going below 100K. Unclear if due to a specific compiler optimization. See [Issue #256](https://github.com/blueCFD/Core/issues/256) for more details.
 
-    b. `multiRegion/CHT/notchedRoller` crashes due to failing to communicate with MS-MPI's SMPD, but only happens when using one of our internal testing loops. It works well when running manually and when using OpenFOAM's `Alltest` script.
-
-    b. `multiphaseEuler/titaniaSynthesis*` also crashes due to failing to communicate with MS-MPI's SMPD, but only happens when using the same internal testing loop. It works well when running manually and when using OpenFOAM's `Alltest` script.
+    b. `multiRegion/CHT/notchedRoller` and `multiphaseEuler/titaniaSynthesis*` may crash due to failing to communicate with MS-MPI's SMPD, but so far it only has happened when using one of our internal testing loops. It works well when running manually and when using OpenFOAM's `Alltest` script.
 
 
 # blueCFD-Core 2020-1
