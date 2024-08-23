@@ -32,6 +32,11 @@ Start the MINGW64 Shell and install the following packages:
     pacman -S mingw64/mingw-w64-x86_64-metis mingw64/mingw-w64-x86_64-parmetis
     ```
 
+4. Extra useful packages:
+
+    ```
+    pacman -S mingw64/mingw-w64-x86_64-wxPython
+    ```
 
 ## Essential packages for blueCFD-Core 2020 and older
 
