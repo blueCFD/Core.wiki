@@ -4,6 +4,8 @@
   * [Work environment for blueCFD-Core 2016-2 and 2017](#work-environment-for-bluecfd-core-2016-2-and-2017)
 * [Updating the build of OpenFOAM 4.x in blueCFD-Core 2016](#updating-the-build-of-openfoam-4x-in-bluecfd-core-2016)
 * [Updating the build of OpenFOAM 5.x in blueCFD-Core 2017](#updating-the-build-of-openfoam-5x-in-bluecfd-core-2017)
+* [Updating the build of OpenFOAM 8 in blueCFD-Core 2020](#updating-the-build-of-openfoam-8-in-bluecfd-core-2020)
+* [Updating the build of OpenFOAM 12 in blueCFD-Core 2024](#updating-the-build-of-openfoam-12-in-bluecfd-core-2024)
 
 
 # Introduction
@@ -216,3 +218,10 @@ please follow these steps:
 It it gives any errors, try running step #3 once again, but if doesn't solve
 the problem, please open a report at
 [blueCFD-Core's Issue Tracker](https://github.com/blueCFD/Core/issues).
+
+
+# Updating the build of OpenFOAM 8 in blueCFD-Core 2020
+# Updating the build of OpenFOAM 12 in blueCFD-Core 2024
+
+For OpenFOAM 8 and 12, as provided with blueCFD-Core 2020 and 2024, the instructions at [Updating the build of OpenFOAM 5.x in blueCFD-Core 2017](#updating-the-build-of-openfoam-5x-in-bluecfd-core-2017) are still exactly the same.
+
