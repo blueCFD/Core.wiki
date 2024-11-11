@@ -20,7 +20,7 @@ infrastructure provided with blueCFD-Core 2016 and 2017.
 This depends on the version  of blueCFD-Core that you are currently using:
 
 * [Work environment for blueCFD-Core 2016-1](#work-environment-for-bluecfd-core-2016-1)
-* [Work environment for blueCFD-Core 2016-2 and 2017](#work-environment-for-bluecfd-core-2016-2-and-2017)
+* [Work environment for blueCFD-Core 2016-2 and newer versions](#work-environment-for-bluecfd-core-2016-2-and-newer-versions)
 
 
 ## Work environment for blueCFD-Core 2016-1
@@ -70,7 +70,7 @@ located at the base installation folder, e.g. at `C:\Program Files\blueCFD-Core-
 **Next step**: [Updating the build of OpenFOAM 4.x in blueCFD-Core 2016](#updating-the-build-of-openfoam-4x-in-bluecfd-core-2016)
 
 
-## Work environment for blueCFD-Core 2016-2 and 2017
+## Work environment for blueCFD-Core 2016-2 and newer versions
 
 Even though as of blueCFD-Core 2016-2 we have improved considerably the handling
 of spaces in directory/folder/file paths for building source code, please keep
